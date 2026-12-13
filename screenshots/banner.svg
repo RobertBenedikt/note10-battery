@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="398" viewBox="0 0 1200 398" font-family="DejaVu Sans, sans-serif">
+<title>Battery Saver pro Samsung Galaxy Note10+ 5G</title>
+<defs><clipPath id="frame"><rect width="1200" height="398" rx="28"/></clipPath>
+<linearGradient id="a" x2="1" y2=".3"><stop stop-color="#65e5ff"/><stop offset=".48" stop-color="#829aff"/><stop offset="1" stop-color="#d89eff"/></linearGradient>
+<radialGradient id="b" cx=".78" cy=".51" r=".7"><stop stop-color="#2a305d"/><stop offset="1" stop-color="#0c0e19"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#9ea5ef" opacity=".22"/></pattern>
+</defs>
+<rect width="1200" height="398" rx="28" fill="url(#b)"/>
+<path d="M651 10H1170V386H651Z" fill="url(#grid)"/>
+<g clip-path="url(#frame)" fill="none" stroke="#828de0" opacity=".18"><circle cx="930" cy="208" r="208"/><circle cx="930" cy="208" r="245"/><circle cx="930" cy="208" r="290"/></g>
+<rect x="66" y="61" width="48" height="48" rx="14" fill="#252946"/>
+<path d="M94 67L77 88H88L85 103L103 81H92Z" fill="url(#a)"/>
+<text x="134" y="93" fill="#bbcbff" font-size="21" font-weight="bold" letter-spacing="3">GALAXY NOTE10+ 5G</text>
+<text x="60" y="205" font-size="84" font-weight="bold" letter-spacing="-4" fill="white">Battery Saver</text>
+<text x="66" y="264" font-size="29" fill="#ced4ed">Nabíjení podle vlastních mezí</text>
+<text x="67" y="335" font-size="19" letter-spacing="2" fill="#92dfff">ANDROID 14   ·   ROOT   ·   /e/OS</text>
+<g fill="none" stroke-linecap="round">
+<circle cx="930" cy="208" r="169" stroke="#9caaf3" stroke-width="3" stroke-dasharray="1 9" opacity=".65"/>
+<path d="M824 314A150 150 0 1 1 1036 314" stroke="#393e61" stroke-width="20"/>
+<path d="M787 162A150 150 0 0 1 1078 231" stroke="url(#a)" stroke-width="20"/>
+</g>
+<g fill="white"><circle cx="787" cy="162" r="6"/><circle cx="1078" cy="231" r="6"/></g>
+<g text-anchor="middle"><text x="930" y="218" fill="white" font-size="46" font-weight="bold" letter-spacing="-2">30–80 %</text>
+<text x="930" y="257" fill="#b9c3ff" font-size="15" letter-spacing="2">VÝCHOZÍ MEZE</text></g>
+</svg>

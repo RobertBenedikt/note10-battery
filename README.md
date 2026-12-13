@@ -1,29 +1,50 @@
-# Battery Saver Note10+
+![Battery Saver pro Galaxy Note10+ 5G – výchozí meze 30 až 80 %](screenshots/banner.svg)
 
-![Developed with OpenAI Codex](https://img.shields.io/badge/Developed_with-OpenAI_Codex-412991?logo=openai&logoColor=white)
+<p align="center">
+  <a href="https://github.com/RobertBenedikt/note10-battery/releases/latest/download/BatterySaver.apk"><img alt="Stáhnout APK" src="https://img.shields.io/badge/St%C3%A1hnout_APK-564AC5?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
+  <a href="https://github.com/RobertBenedikt/note10-battery/releases/latest"><img alt="Aktuální vydání" src="https://img.shields.io/github/v/release/RobertBenedikt/note10-battery?style=for-the-badge&amp;label=Vyd%C3%A1n%C3%AD&amp;color=327995"></a>
+</p>
 
-**[Stáhnout APK · Download APK](https://raw.githubusercontent.com/RobertBenedikt/note10-battery/refs/heads/main/BatterySaver.apk?version=15)** · [SHA-256](update.json) · Android 14 · CZ UI
+<p align="center">
+  <a href="#prvn%C3%AD-spu%C5%A1t%C4%9Bn%C3%AD">První spuštění</a> · <a href="update.json">SHA-256</a> · <a href="https://github.com/RobertBenedikt/note10-battery/releases">Všechna vydání</a>
+</p>
 
-**Robert Benedikt** · Nezávislý komunitní projekt.
+## Jak Battery Saver funguje
 
-Samostatná aplikace pro řízení nabíjení na rootnutém Galaxy Note10+ 5G vychází z [Battery Saver](https://github.com/RobertBenedikt/batteryserver).
+Necháváte telefon celý den na nabíječce? Zvolte si, při kolika procentech se nabíjení zastaví a kdy se zase obnoví. **Kabel může zůstat připojený.** Během pauzy běží telefon na baterii.
 
-![Přehled](screenshots/Note10-0.png) ![Profil](screenshots/Note10-1.png) ![Nastavení](screenshots/Note10-2.png)
+| 🔋 Obnovení | ⏸ Pozastavení | 🌡 Teplotní ochrana |
+| :--- | :--- | :--- |
+| Při **30 %** se nabíjení znovu povolí. | Při **80 %** se nabíjení zastaví. | Při **40 °C** začne pauza, která trvá do ochlazení na **36 °C**. |
 
-## Pro koho je určená
+## Přímo z telefonu
 
-Galaxy Note10+ 5G (d2x, Android 14, SM-N976B nebo SM-N976N) s rootem. Vyzkoušeno na /e/OS. Telefon musí podporovat přepínač batt_slate_mode. Aplikace má samostatný balíček cz.baterie.straz.note10.
+Na snímcích z Galaxy Note10+ je vlastní profil **20–80 %**. Kliknutím na snímek ho otevřete samostatně.
 
-## Použití
+| Přehled baterie | Profil nabíjení | Nastavení |
+| :---: | :---: | :---: |
+| [![Stav baterie, proud, teplota a napětí](screenshots/Note10-0.png)](screenshots/Note10-0.png) | [![Vlastní profil se sbalenými posuvníky](screenshots/Note10-1.png)](screenshots/Note10-1.png) | [![Kontrola aktualizací a diagnostika](screenshots/Note10-2.png)](screenshots/Note10-2.png) |
+| Nabití a živé hodnoty | Nastavitelné meze | Aktualizace z GitHubu |
 
-1. Vypněte ostatní regulátory nabíjení. V Magisku povolte aplikaci přístup superuživatele jen pokud jí důvěřujete. Root dává plný přístup k zařízení.
-2. Klepněte na profil, vyberte Vlastní a rozbalte Meze nabíjení. Výchozí hodnoty jsou 30 a 80 %. Zapněte dohled a povolte oznámení.
-3. Na horní mezi se napájení pozastaví a telefon běží na baterii. Na dolní se nabíjení znovu povolí. Při 40 °C se uplatní teplotní pauza do 36 °C.
-4. Před odinstalací nebo odebráním rootu vypněte dohled a ověřte nabíjení. Při ztrátě oprávnění během pauzy může napájení zůstat vypnuté. V takovém případě telefon restartujte.
+## První spuštění
 
-## Aktualizace a sestavení
+**Podporované zařízení** je Samsung Galaxy Note10+ 5G (`d2x`, SM-N976B nebo SM-N976N) s Androidem 14 a rootem. Aplikaci jsme vyzkoušeli na /e/OS. Telefon musí podporovat přepínač `batt_slate_mode`.
 
-Každých šest hodin při dostupném připojení aplikace kontroluje update.json ve větvi main v RobertBenedikt/note10-battery. Android může úlohu odložit. Aplikace ověřuje SHA-256, název balíčku, vyšší verzi a shodný podpis BatterySaver.apk. V Nastavení lze kontroly vypnout nebo spustit ručně. Android může vyžadovat povolení instalací z tohoto zdroje nebo potvrzení instalace.
+1. [Stáhněte BatterySaver.apk](https://github.com/RobertBenedikt/note10-battery/releases/latest/download/BatterySaver.apk) a nainstalujte ji. Vypněte ostatní regulátory nabíjení.
+2. V Magisku otevřete **Superuživatel** a povolte **Battery Saver Note10+**. Root poskytuje plný přístup k telefonu, proto ho udělte pouze aplikaci, které důvěřujete.
+3. Klepněte na **Upravit profil a meze**, vyberte **Vlastní** a rozbalte **Meze nabíjení**. Nastavte obě hodnoty, zapněte dohled a povolte oznámení.
+
+> [!IMPORTANT]
+> Před odinstalací nebo odebráním rootu vypněte dohled a ověřte, že telefon nabíjí. Pokud aplikace během pauzy ztratí root, může napájení zůstat vypnuté. V takovém případě telefon restartujte.
+
+## Aktualizace
+
+Při dostupném připojení aplikace každých šest hodin kontroluje [update.json](update.json). Android může kontrolu odložit. V **Nastavení** ji můžete spustit ručně nebo automatické kontroly vypnout.
+
+Před instalací aplikace ověří SHA-256, název balíčku, vyšší verzi a shodný podpis APK. Android může vyžadovat povolení instalací z tohoto zdroje nebo potvrzení instalace.
+
+<details>
+<summary><strong>Pro vývojáře · Sestavení a podpis APK</strong></summary>
 
 Vyžaduje JDK 21 nebo 25, Android SDK 35, Build Tools 35.0.0, zip, Python 3 a OpenSSL.
 
@@ -37,8 +58,13 @@ bash build.sh
 
 Výstupy out/BatterySaver.apk a out/update.json patří do kořene repozitáře ve stejném vydání. Vlastní sestavení vytvoří nový podpis v .signing, pokud není zadaný KEY_DIR s existujícím klíčem. Klíč i heslo uchovávejte mimo veřejný repozitář.
 
+</details>
 
 ## Autoři a poděkování
+
+![Developed with OpenAI Codex](https://img.shields.io/badge/Developed_with-OpenAI_Codex-412991?logo=openai&logoColor=white)
+
+Samostatná aplikace navazuje na [Battery Saver](https://github.com/RobertBenedikt/batteryserver). Používá vlastní balíček `cz.baterie.straz.note10`.
 
 - **Robert Benedikt** – Tvůrce a správce projektu, architektura a požadavky.
 - **OpenAI Codex (GPT-6)** – Vývoj softwaru s podporou AI, implementace, bezpečnostní kontrola, testování a dokumentace.
