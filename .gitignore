@@ -1,0 +1,5 @@
+out/
+tests/
+.signing/
+*.p12
+pass
