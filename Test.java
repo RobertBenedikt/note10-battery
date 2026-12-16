@@ -2,6 +2,18 @@ package cz.baterie.straz.note10;
 class Test{
  public static void main(String[] args){
   int count=0;
+  String d2x=Rules.D2X_MA_BUILD;
+  assert Rules.currentMa(1650,d2x)==1650;
+  assert Rules.currentMa(402,d2x)==402;
+  assert Rules.currentMa(-367,d2x)==-367;
+  assert Rules.currentMa(0,d2x)==0;
+  assert Rules.currentMa(Integer.MIN_VALUE,d2x)==Integer.MIN_VALUE;
+  assert Rules.currentMa(Integer.MIN_VALUE,"other")==Integer.MIN_VALUE;
+  assert Rules.currentMa(1650000,"other")==1650;
+  assert Rules.currentMa(-367500,"other")==-368;
+  assert Rules.currentMa(1000,"other")==1;
+  assert Rules.currentMa(402,"other")==0;
+  count+=10;
   assert Rules.note10("samsung","d2x","SM-N976B",34);
   assert Rules.note10("Samsung","d2x","SM-N976N",34);
   assert !Rules.note10("samsung","d2s","SM-N975F",34);

@@ -20,8 +20,8 @@ public class Check extends JobService {
    t=i.getIntExtra("temperature",-999);
    mv=i.getIntExtra("voltage",0);
    charging=i.getIntExtra("status",0)==BatteryManager.BATTERY_STATUS_CHARGING;
-   int ua=c.getSystemService(BatteryManager.class).getIntProperty(BatteryManager.BATTERY_PROPERTY_CURRENT_NOW);
-   if(ua!=Integer.MIN_VALUE)ma=ua/1000;
+   int raw=c.getSystemService(BatteryManager.class).getIntProperty(BatteryManager.BATTERY_PROPERTY_CURRENT_NOW);
+   ma=Rules.currentMa(raw,Build.FINGERPRINT);
    power=i.getIntExtra("plugged",0)!=0;
   }
  }

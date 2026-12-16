@@ -1,5 +1,12 @@
 package cz.baterie.straz.note10;
 class Rules {
+ // This d2x build exposes current_now in mA through BatteryManager.
+ // Never infer units from magnitude: tiny currents also occur on standard Android.
+ static final String D2X_MA_BUILD="samsung/lineage_d2x/d2x:14/AP2A.240905.003/eng.root.20241218.034749:userdebug/release-keys";
+ static int currentMa(int raw,String fingerprint){
+  if(raw==Integer.MIN_VALUE||D2X_MA_BUILD.equals(fingerprint))return raw;
+  return (int)((raw+(raw<0?-500L:500L))/1000L);
+ }
  static boolean note10(String manufacturer,String device,String model,int sdk){
   return "samsung".equalsIgnoreCase(manufacturer) && "d2x".equals(device) && sdk==34 &&
     ("SM-N976B".equals(model)||"SM-N976N".equals(model));
